@@ -1,0 +1,47 @@
+[
+    {
+        "login": "ivan",
+        "password": "12345",
+        "name": "Иван Петров",
+        "age": "25",
+        "city": "Москва",
+        "phone": "+7 999 123-45-67",
+        "email": "ivan@example.com"
+    },
+    {
+        "login": "maria",
+        "password": "qwerty",
+        "name": "Мария Иванова",
+        "age": "30",
+        "city": "Санкт-Петербург",
+        "phone": "8 912 345-67-89",
+        "email": "maria@mail.ru"
+    },
+    {
+        "login": "alex",
+        "password": "pass123",
+        "name": "Алексей Смирнов",
+        "age": "35",
+        "city": "Новосибирск",
+        "phone": "+7-913-987-65-43",
+        "email": "alex@gmail.com"
+    },
+    {
+        "login": "егорик220",
+        "password": "12345",
+        "name": "Егор",
+        "age": "67",
+        "city": "Кузбас",
+        "phone": "+78005553535",
+        "email": "milanka@mail.ru"
+    },
+    {
+        "login": "12345",
+        "password": "12345",
+        "name": "Никитка",
+        "age": "67",
+        "city": "Краснодар",
+        "phone": "+78005553535",
+        "email": "1234@mail.ru"
+    }
+]
